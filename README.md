@@ -25,7 +25,7 @@ Install these three tools on your machine first:
 ### Step 1: Clone This Repository & Start PaddleOCR
 1. Open PowerShell and run:
    ```powershell
-   git clone https://github.comJasvantSahu/dify-paddleocr-doc-extractor.git
+   git clone https://github.com/JasvantSahu/dify-paddleocr-doc-extractor.git
    cd dify-paddleocr-doc-extractor
    ```
 2. Pull the base image and start the PaddleOCR API container:
@@ -44,7 +44,7 @@ Install these three tools on your machine first:
 ### Step 2: Set Up Self-Hosted Dify
 1. In a separate folder (e.g., `D:\dify`), clone Dify and create `.env`:
    ```powershell
-   git clone https://github.comlanggenius/dify.git
+   git clone https://://github.com/dify.git
    cd dify\docker
    copy .env.example .env
    ```
