@@ -44,7 +44,7 @@ Install these three tools on your machine first:
 ### Step 2: Set Up Self-Hosted Dify
 1. In a separate folder (e.g., `D:\dify`), clone Dify and create `.env`:
    ```powershell
-   git clone https://://github.com/dify.git
+   git clone https://github.com/langgenius/dify.git
    cd dify\docker
    copy .env.example .env
    ```
